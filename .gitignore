@@ -1,0 +1,5 @@
+.godot/
+*.import
+tmp/
+.agent_tasks/
+.env

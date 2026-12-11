@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="GateriLintConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/gateri_lint/config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+project_root = "res://demo"
+source_dirs = PackedStringArray("game")
+gameplay_dirs = PackedStringArray("game")
+launch_globs = PackedStringArray("scripts/*.sh")

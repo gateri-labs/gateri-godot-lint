@@ -1,0 +1,19 @@
+# The release zip and the Asset Library download are `git archive` of the release commit.
+# They hold the add-on, the licence and the README only.
+/* export-ignore
+/addons -export-ignore
+/LICENSE -export-ignore
+/README.md -export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.github export-ignore
+/asset-store export-ignore
+/demo export-ignore
+/docs export-ignore
+/scripts export-ignore
+/tests export-ignore
+/CHANGELOG.md export-ignore
+/SUBMISSION.md export-ignore
+/lint.tres export-ignore
+/lint_baseline.json export-ignore
+/project.godot export-ignore

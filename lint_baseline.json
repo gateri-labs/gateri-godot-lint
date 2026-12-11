@@ -1,0 +1,85 @@
+{
+	"files": {
+		"addons/gateri_lint/cli.gd": {
+			"lines": 77,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/config.gd": {
+			"lines": 108,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/dock.gd": {
+			"lines": 45,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/finding.gd": {
+			"lines": 42,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/lexer.gd": {
+			"lines": 48,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/plugin.gd": {
+			"lines": 20,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/ratchet.gd": {
+			"lines": 198,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/result.gd": {
+			"lines": 35,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/rule.gd": {
+			"lines": 29,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/rules/engine_frame_counter.gd": {
+			"lines": 35,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/rules/global_random.gd": {
+			"lines": 39,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/rules/headless_launch.gd": {
+			"lines": 67,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/rules/state_resource.gd": {
+			"lines": 57,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/rules/stringname_sort.gd": {
+			"lines": 140,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/runner.gd": {
+			"lines": 182,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"addons/gateri_lint/source.gd": {
+			"lines": 31,
+			"private_reaches": 0,
+			"untyped": 0
+		}
+	},
+	"version": 1
+}
